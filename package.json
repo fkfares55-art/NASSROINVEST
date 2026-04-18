@@ -1,0 +1,15 @@
+{
+  "name": "nassroinvest-platform",
+  "version": "1.0.0",
+  "description": "NASSROINVEST Investment Platform Backend",
+  "main": "main.js",
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "build": "echo 'Building...'"
+  },
+  "dependencies": {
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.3.1"
+  }
+}
